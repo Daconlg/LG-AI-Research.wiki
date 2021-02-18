@@ -24,4 +24,4 @@
 
 ![image](https://user-images.githubusercontent.com/17453822/108416201-b9435280-7271-11eb-936c-49b8e12b9251.png)
 
-**The same quality columns(10), but the meaning and distribution are different by fwver**
+**The same quality column(10), but the meaning and distribution are different by fwver**
