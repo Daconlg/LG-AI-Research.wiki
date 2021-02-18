@@ -1,3 +1,5 @@
 Welcome to the LG-AI-Research wiki!
 
-## [Error Analysis](https://github.com/Daconlg/LG-AI-Research/wiki/Error-Analysis)
+1. ## [Analysis of Complaint Cause](https://github.com/Daconlg/LG-AI-Research/wiki/Error-Analysis)
+
+2. ## Interpretation of Error Relationship
