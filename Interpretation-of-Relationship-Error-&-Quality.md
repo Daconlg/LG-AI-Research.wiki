@@ -21,7 +21,10 @@
 
 
 # The correlation between quality and errors
-- Used Algorithms :Pearson correlation coefficient and spearman's rank correlation coefficient
+### Used Algorithms
+- Pearson correlation coefficient
+- Spearman's rank correlation coefficient
+
 ![image](https://user-images.githubusercontent.com/17453822/108416839-99605e80-7272-11eb-9a79-3be24610465f.png)
 
 ### Result
